@@ -11,10 +11,7 @@ Hadaf Raqi is a clean, easy-to-use currency exchange website for a Dubai shop. I
 - Staff access gate with account name and password
 
 ## Screenshots
-![Rates Board](screenshots/rates-board.svg)
-![Converter](screenshots/converter.svg)
-![Admin](screenshots/admin.svg)
-![History](screenshots/history.svg)
+
 
 ## How To Run Locally
 1. Open the folder in VS Code or your editor.
@@ -26,12 +23,3 @@ python3 -m http.server
 
 3. Visit http://localhost:8000/hadaf-raqi/ in your browser.
 
-## Data Source
-This project uses default rates stored in js/data.js. Rates can also be updated through the Admin page, which saves new values in localStorage. You can replace the defaults with a public exchange-rate API if needed.
-
-### Admin Gate
-The admin page uses an account name and password configured in js/admin-auth.js. Change the ACCOUNT_NAME and PASSWORD values there.
-
-## Deployment
-- GitHub Pages: Push the hadaf-raqi folder to a GitHub repo and enable Pages.
-- Netlify: Drag and drop the hadaf-raqi folder into Netlify Deploy or connect the repo.
