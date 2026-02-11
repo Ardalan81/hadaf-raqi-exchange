@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hadaf Raqi | Staff Sign In</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="picture/image.png" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <div class="brand">
+          <img class="brand-logo" src="picture/image.png" alt="Hadaf Raqi logo" />
+          <div class="brand-text">
+            <strong>Hadaf Raqi</strong>
+            <span>Exchange shop in Dubai • Staff access</span>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Rates</a>
+          <a href="converter.html">Converter</a>
+          <a href="history.html">History</a>
+          <a href="staff.html">Staff Sign In</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <h1>Staff sign in</h1>
+          <p>Enter your account name and password to update rates.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container card">
+        <form id="adminLoginForm" class="staff-card">
+          <div class="control">
+            <label for="adminAccount">Account name</label>
+            <input id="adminAccount" type="text" placeholder="Account name" />
+          </div>
+          <div class="control">
+            <label for="adminPassword">Password</label>
+            <input id="adminPassword" type="password" placeholder="••••••" />
+          </div>
+          <div class="form-actions">
+            <button class="button" type="submit">Sign in</button>
+          </div>
+        </form>
+        <div id="adminLoginMessage"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">Hadaf Raqi Exchange • Dubai</div>
+    </footer>
+
+    <script src="js/admin-auth.js"></script>
+    <script src="js/admin-login.js"></script>
+  </body>
+</html>

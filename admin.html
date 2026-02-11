@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hadaf Raqi | Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="picture/image.png" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <div class="brand">
+          <img class="brand-logo" src="picture/image.png" alt="Hadaf Raqi logo" />
+          <div class="brand-text">
+            <strong>Hadaf Raqi</strong>
+            <span>Exchange shop in Dubai • Staff access</span>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Rates</a>
+          <a href="converter.html">Converter</a>
+          <a href="history.html">History</a>
+          <a href="staff.html">Staff Sign In</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <h1>Rate management</h1>
+          <p>
+            Update buy and sell rates for today’s board.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container card">
+        <div id="adminGate" class="gate">
+          <div class="gate-box">
+            <h2>Staff only</h2>
+            <p>Enter account name and password to edit rates.</p>
+            <div class="control">
+              <label for="accountInput">Account name</label>
+              <input id="accountInput" type="text" placeholder="Account name" />
+            </div>
+            <div class="control">
+              <label for="passcodeInput">Password</label>
+              <input id="passcodeInput" type="password" placeholder="••••••" />
+            </div>
+            <div class="form-actions">
+              <button class="button" id="passcodeBtn" type="button">Unlock</button>
+            </div>
+            <p id="passcodeMessage" class="small-note"></p>
+          </div>
+        </div>
+
+        <div id="adminContent" hidden>
+          <form id="rateForm" class="converter-grid">
+            <div class="control">
+              <label for="currencySelect">Currency</label>
+              <select id="currencySelect"></select>
+            </div>
+            <div class="control">
+              <label for="buyInput">Buy rate</label>
+              <input id="buyInput" type="number" min="0" step="0.0001" />
+            </div>
+            <div class="control">
+              <label for="sellInput">Sell rate</label>
+              <input id="sellInput" type="number" min="0" step="0.0001" />
+            </div>
+          <div class="form-actions">
+            <button class="button" type="submit">Save rate</button>
+            <button class="button secondary" type="button" id="resetBtn">Reset to default</button>
+          </div>
+        </form>
+
+          <div id="status" class="notice"></div>
+          <p id="lastUpdated" class="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">Staff access only.</div>
+    </footer>
+
+    <script src="js/admin-auth.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/admin-gate.js"></script>
+    <script src="js/admin.js"></script>
+  </body>
+</html>

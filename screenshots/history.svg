@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#f6f2ed" />
+  <rect x="60" y="60" width="780" height="400" rx="28" fill="#ffffff" stroke="#e3dcd4" />
+  <text x="110" y="150" font-size="36" font-family="Arial, sans-serif" fill="#2b7a78">Rate History</text>
+  <text x="110" y="195" font-size="18" font-family="Arial, sans-serif" fill="#5a6a72">Track last 7 or 30 days</text>
+  <polyline points="110,340 200,300 300,320 400,280 500,260 600,290 700,250" fill="none" stroke="#2b7a78" stroke-width="6" />
+</svg>
